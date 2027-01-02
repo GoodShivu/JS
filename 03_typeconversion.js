@@ -17,3 +17,7 @@ let boolean_is_out = Boolean(is_out)
 
 //"" => false
 //"shivam" => true 
+
+console.log("10"+ 5+ 5)
+
+console.log(5+ 5 +"10")
