@@ -10,7 +10,7 @@ let boolean_is_out = Boolean(is_out)
 //console.log(typeof boolean_is_out)
 //console.log(boolean_is_out)
 
-//in boolean type:
+//in boolean type :
 //0 => false
 //1 => true
 //2123 => true
